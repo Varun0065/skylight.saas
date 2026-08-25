@@ -1,0 +1,13 @@
+{
+  "name": "skylight-saas",
+  "version": "3.0.0",
+  "description": "SKYLIGHT all-in-one business operating system MVP",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
